@@ -1,0 +1,6 @@
+# Excel con dati veri delle socie: non vanno mai in questa repository.
+*.xlsx
+*.xls
+*.csv
+# Unica eccezione: il file con dati inventati
+!Caratteri_Cubitali_mappatura_DATI_DI_ESEMPIO.xlsx
